@@ -1,3 +1,4 @@
+// Komponent för att hantera att skicka meddelanden och announcments
 import {useState} from 'react';
 import connection from "./signalr";
 function MessageInput() {
