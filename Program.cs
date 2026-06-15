@@ -22,15 +22,12 @@ builder.Services.AddCors(options =>
 
 var app = builder.Build();
 
-
-
 app.UseHttpsRedirection();
 
 app.UseCors("CorsPolicy");
 
 app.MapControllers();
-
-// SignalR Hub
+//LÄgg till huben
 app.MapHub<ChatHub>("/chatHub");
 
 app.Run();
