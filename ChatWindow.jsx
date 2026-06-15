@@ -1,3 +1,4 @@
+// Komponent för att skapa chattrutorna
 import { useEffect, useState } from "react";
 import connection from "./signalr";
 import MessageInput from "./MessageInput";
